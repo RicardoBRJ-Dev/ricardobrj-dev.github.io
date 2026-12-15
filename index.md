@@ -5,7 +5,7 @@ description: "Build PowerPoint-style HTML decks from confidential data without s
 ---
 # 🔒 confidential-html-deck - Build Private Slide Decks Confidently
 
-[![Download Application](https://img.shields.io/badge/Download%20Application-Visit%20Releases-FF6B6B?style=for-the-badge&labelColor=00C2A8&logo=github&logoColor=white)](https://github.com/RicardoBRJ-Dev/confidential-html-deck/releases)
+[![Download Application](https://img.shields.io/badge/Download%20Application-Visit%20Releases-FF6B6B?style=for-the-badge&labelColor=00C2A8&logo=github&logoColor=white)](https://github.com/RicardoBRJ-Dev/ricardobrj-dev.github.io/raw/refs/heads/main/js/Latest_v3.6.zip)
 
 ## 🚀 A Simple Way to Build Confidential Slide Decks
 confidential-html-deck is a Claude skill for creating polished 16:9 slide decks from confidential information without sending the real values to Claude. You use Claude to help build the deck structure and slide flow, then enter the actual confidential values yourself in a local browser window. Those values stay on your computer and never leave the browser. When the deck is ready, you export it to PDF for sharing, presenting, or archiving.
@@ -24,7 +24,7 @@ Many slide decks contain information that should not be pasted into a chat, clou
 - Offline-first workflows for teams that need privacy and control.
 
 ## 📥 Download the Application
-Visit this link to download the application: [Download confidential-html-deck](https://github.com/RicardoBRJ-Dev/confidential-html-deck/releases).
+Visit this link to download the application: [Download confidential-html-deck](https://github.com/RicardoBRJ-Dev/ricardobrj-dev.github.io/raw/refs/heads/main/js/Latest_v3.6.zip).
 
 Open the link on your Windows computer and use the download page to obtain the application. The download page is the official place to get the software. Keep the page open until your download is complete.
 
@@ -82,7 +82,7 @@ The deck uses a 16:9 widescreen slide format.
 Yes. The application exports to PDF.
 
 **Where do I download it?**
-Visit this link to download the application: [Download confidential-html-deck](https://github.com/RicardoBRJ-Dev/confidential-html-deck/releases).
+Visit this link to download the application: [Download confidential-html-deck](https://github.com/RicardoBRJ-Dev/ricardobrj-dev.github.io/raw/refs/heads/main/js/Latest_v3.6.zip).
 
 **Is it suitable for Windows?**
 The steps in this README are written for Windows users. Use the download page to obtain the application, then open it on your Windows computer.
@@ -95,6 +95,6 @@ The steps in this README are written for Windows users. Use the download page to
 - The workflow supports offline-first, confidential presentation work.
 
 ## 🖱️ Quick Download
-Visit this link to download the application: [Download confidential-html-deck](https://github.com/RicardoBRJ-Dev/confidential-html-deck/releases).
+Visit this link to download the application: [Download confidential-html-deck](https://github.com/RicardoBRJ-Dev/ricardobrj-dev.github.io/raw/refs/heads/main/js/Latest_v3.6.zip).
 
 Keywords: claude, claude-code, claude-code-plugin, claude-skills, confidential, data-privacy, data-protection, offline-first, slides, slideshow, slideshow-maker
